@@ -202,3 +202,21 @@
   title_zh: 常用的离散型分布
   title_en: Common discrete distributions
   section: '2.3'
+- resource_id: probability-2-4
+  resource_type: teaching
+  related_publication_or_course: probability
+  sha256: 5556402f2e9424aced8dbe1b7653d77afe17582272f3c1f467283bdbf0ca4b4b
+  format: pdf
+  size: 1375245
+  language: zh
+  version: unknown
+  license: User-authorized distribution on this personal academic website; no general
+    reuse licence granted.
+  permission_status: approved
+  approval_reference: probability-2-4-5556402f2e94
+  public_path: public/teaching/probability-2-4.pdf
+  last_updated: '2026-11-25'
+  chapter_id: chapter-02
+  title_zh: 常用的连续型分布
+  title_en: Common continuous distributions
+  section: '2.4'

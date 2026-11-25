@@ -110,3 +110,14 @@
     the existing PDF reading editions; preserve the original PPTX files privately.'
   scope: website-public-distribution
   approved_date: '2026-11-10'
+- resource_id: probability-2-4
+  sha256: 5556402f2e9424aced8dbe1b7653d77afe17582272f3c1f467283bdbf0ca4b4b
+  public_path: public/teaching/probability-2-4.pdf
+  approved_by: Ze-Qiang Linli
+  approval_reference: probability-2-4-5556402f2e94
+  evidence: 'User instruction on 2026-11-25: upload the Probability Theory section
+    2.4 course slides to this personal academic website. Following the established
+    course publishing format, publish the PDF reading edition and preserve the original
+    PPTX privately.'
+  scope: website-public-distribution
+  approved_date: '2026-11-25'
