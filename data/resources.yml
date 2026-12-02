@@ -220,3 +220,21 @@
   title_zh: 常用的连续型分布
   title_en: Common continuous distributions
   section: '2.4'
+- resource_id: probability-2-5
+  resource_type: teaching
+  related_publication_or_course: probability
+  sha256: 0b7942017f3646dc48bb9f6c866be93888ab93f9264e07311edf24f619fecf34
+  format: pdf
+  size: 645226
+  language: zh
+  version: unknown
+  license: User-authorized distribution on this personal academic website; no general
+    reuse licence granted.
+  permission_status: approved
+  approval_reference: probability-2-5-0b7942017f36
+  public_path: public/teaching/probability-2-5.pdf
+  last_updated: '2026-12-02'
+  chapter_id: chapter-02
+  title_zh: 随机变量函数的分布
+  title_en: Distributions of functions of random variables
+  section: '2.5'

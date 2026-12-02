@@ -121,3 +121,12 @@
     PPTX privately.'
   scope: website-public-distribution
   approved_date: '2026-11-25'
+- resource_id: probability-2-5
+  sha256: 0b7942017f3646dc48bb9f6c866be93888ab93f9264e07311edf24f619fecf34
+  public_path: public/teaching/probability-2-5.pdf
+  approved_by: Ze-Qiang Linli
+  approval_reference: probability-2-5-0b7942017f36
+  evidence: 'User instruction on 2026-12-02: publish the Probability Theory section
+    2.5 PDF course slides on this personal academic website.'
+  scope: website-public-distribution
+  approved_date: '2026-12-02'
