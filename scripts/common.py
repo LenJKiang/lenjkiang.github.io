@@ -81,6 +81,8 @@ def validate(root=ROOT):
  for x in d['publications']:
   required(x,['id','title','authors','journal','year','doi','publisher_url','summary_zh','summary_en','research_category','selected','pdf_version','pdf_permission_status','pdf_public_path','publication_type']); source(x)
   text(x,['title','journal','publication_type']); assert isinstance(x['authors'],list) and x['authors'] and all(isinstance(a,str) and a for a in x['authors']),'Invalid authors'
+  if 'journal_en' in x:text(x,['journal_en'])
+  if 'journal_indexing_zh' in x or 'journal_indexing_en' in x:text(x,['journal_indexing_zh','journal_indexing_en'])
   assert type(x['year']) is int and 1900<=x['year']<=2100,'Invalid publication year'
   assert type(x['selected']) is bool,'selected must be boolean'
   if 'selected_order' in x:assert type(x['selected_order']) is int and x['selected_order']>0,'Invalid selected publication order'

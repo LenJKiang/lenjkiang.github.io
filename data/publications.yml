@@ -659,3 +659,37 @@
   authors_complete: true
   pdf_links_enabled: false
   pdf_display_decision: Not required by owner, 2026-10-27
+- id: smoking-cortical-thickness-normative-modeling
+  title: 吸烟成瘾者皮层厚度的个体化偏离模式：基于常模建模的MRI研究
+  authors:
+  - 林李泽强
+  - 胡康
+  - 赵维
+  - 郭水霞
+  - 时园园
+  - 李彩霞
+  journal: 磁共振成像
+  journal_en: Chinese Journal of Magnetic Resonance Imaging
+  journal_indexing_zh: CSCD 核心库
+  journal_indexing_en: CSCD Core Collection
+  year: 2026
+  doi: null
+  publisher_url: null
+  summary_zh: null
+  summary_en: null
+  research_category: brain-applications
+  publication_type: journal-article
+  selected: false
+  pdf_version: unknown
+  pdf_permission_status: external_link_only
+  pdf_public_path: null
+  pdf_links_enabled: false
+  verified_source:
+  - Owner-confirmed publication citation, 2026-12-10
+  - https://coaa.istic.ac.cn/openjournal/periodical/cgzcx
+  - https://lib.bjut.edu.cn/fj/hexinqikandaohang/CSCDlist2025-2026.pdf#page=13
+  verified_date: '2026-12-10'
+  metadata_status: owner_confirmed_bibliography
+  owner_role: first_author
+  owner_role_source: Author order in the owner-confirmed publication citation, 2026-12-10
+  authors_complete: true

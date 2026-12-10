@@ -40,6 +40,12 @@ def generate(d, cfg, root=ROOT):
         def link(rel, title, cls=''):
             return f'<a class="{cls}" href="{esc(url(rel))}">{esc(title)}</a>'
         def public_url(rel): return base+rel
+        def paper_venue(p):
+            journal = p.get('journal_'+lang, p['journal'])
+            indexing = p.get('journal_indexing_'+lang)
+            if indexing:
+                journal = f'{journal} ({indexing})'
+            return f'{p["year"]} / {esc(journal)}'
         def pdf_links(p):
             if not p.get('pdf_links_enabled', True): return ''
             if p.get('pdf_public_path'):
@@ -50,7 +56,7 @@ def generate(d, cfg, root=ROOT):
         def paper_card(p):
             doi = f'<a class="doi-link" href="https://doi.org/{esc(p["doi"])}">DOI ↗</a> · ' if p['doi'] else ''
             return (f'<article class="paper-card" data-paper="{p["id"]}" data-year="{p["year"]}" data-area="{p["research_category"]}" data-type="{p["publication_type"]}" data-owner-role="{esc(p.get("owner_role","coauthor"))}">'
-                    f'<div class="eyebrow">{p["year"]} / {esc(p["journal"])}</div>'
+                    f'<div class="eyebrow">{paper_venue(p)}</div>'
                     f'<h3>{link("publications/"+p["id"]+".html", p["title"])}</h3>'
                     f'<p class="authors">{esc("; ".join(p["authors"]))}</p>'
                     f'<div class="card-bottom"><span>{doi}{pdf_links(p)}</span></div></article>')
@@ -134,7 +140,7 @@ def generate(d, cfg, root=ROOT):
             abstract = '<p>'+esc(p.get('summary_'+lang))+'</p>' if p.get('summary_'+lang) else ''
             asset = next((a for a in assets.values() if a['public_path']==p.get('pdf_public_path')),None)
             license_link = f'<p class="pdf-license"><a href="{esc(asset["license_url"])}">{esc(asset["license"])}</a></p>' if asset and asset.get('license_url') else ''
-            body = f'<p class="eyebrow">{p["year"]} / {esc(p["journal"])}</p><p class="authors">{esc("; ".join(p["authors"]))}</p>{abstract}<div class="actions">{doi}{external}{pdf_links(p)}</div>{viewer}'
+            body = f'<p class="eyebrow">{paper_venue(p)}</p><p class="authors">{esc("; ".join(p["authors"]))}</p>{abstract}<div class="actions">{doi}{external}{pdf_links(p)}</div>{viewer}'
             write('publications/'+p['id'],p['title'],p['title'],body+license_link+link('research.html#publications',txt('← 返回发表论文','← Back to publications')))
 
         teaching = '<p class="lead">'+esc(profile.get('teaching_overview_'+lang) or txt('课程与教学资料。','Courses and teaching materials.'))+'</p>'
